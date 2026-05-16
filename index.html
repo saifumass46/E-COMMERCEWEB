@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXE FASHION | Exclusive Dress Collection</title>
+  <meta name="description"
+    content="Discover our exclusive collection of luxury dresses — Casual, Party, and Wedding. Shop the finest fashion at LUXE FASHION." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-text">SAIFU FASHION</span>
+        <span class="logo-tagline">Curated Elegance</span>
+      </div>
+      <div class="nav-actions">
+        <div class="search-wrapper">
+          <input type="text" id="searchInput" class="search-input" placeholder="Search dresses..."
+            aria-label="Search dresses" />
+          <span class="search-icon">&#9906;</span>
+        </div>
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <span class="cart-icon">&#9788;</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-subtitle">New Collection 2026</p>
+      <h1 class="hero-title">Dress to<br /><em>Impress</em></h1>
+      <p class="hero-desc">Handpicked luxury dresses for every occasion — from casual elegance to bridal grandeur.</p>
+      <a href="#products" class="hero-cta">Explore Collection</a>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- FILTER & SEARCH BAR -->
+  <section class="filter-section" id="products">
+    <div class="filter-container">
+      <div class="filter-tabs" role="tablist" aria-label="Dress categories">
+        <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true" id="tab-all">All</button>
+        <button class="filter-tab" data-filter="casual" role="tab" aria-selected="false" id="tab-casual">Casual</button>
+        <button class="filter-tab" data-filter="party" role="tab" aria-selected="false" id="tab-party">Party</button>
+        <button class="filter-tab" data-filter="wedding" role="tab" aria-selected="false"
+          id="tab-wedding">Wedding</button>
+      </div>
+      <div class="price-filter">
+        <label for="priceRange" class="price-label">Max Price: <span id="priceValue">₹10,000</span></label>
+        <input type="range" id="priceRange" class="price-slider" min="500" max="10000" step="500" value="10000"
+          aria-label="Filter by max price" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <main class="products-section">
+    <div class="products-grid" id="productsGrid">
+      <!-- Products injected by JS -->
+    </div>
+    <p class="no-results" id="noResults" style="display:none;">No dresses found. Try a different search.</p>
+  </main>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h2 class="cart-title">Your Cart</h2>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items injected by JS -->
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+    </div>
+    <div class="cart-empty" id="cartEmpty">
+      <span class="cart-empty-icon">&#9788;</span>
+      <p>Your cart is empty</p>
+      <p class="cart-empty-sub">Add some beautiful dresses!</p>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand">LUXE FASHION</p>
+      <p class="footer-copy">&copy; 2026 Luxe Fashion. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
